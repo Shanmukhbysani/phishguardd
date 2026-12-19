@@ -24,3 +24,6 @@ pubspec_overrides.yaml
 
 # Local docker Postgres passwords
 phishguard_server/docker-compose.yaml
+
+# Temporary logs
+.*.log
