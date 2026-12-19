@@ -1,0 +1,15 @@
+ERROR: <hidden> to list passwords: ServerpodClientNetworkException:
+ClientException with SocketException: <hidden> host lookup: 'api.serverpod.dev'
+(OS Error: <hidden> nor servname provided, or not known, errno = 8),
+uri=https:<hidden>
+--- status:
+deployment: A subcommand is required under deployment.
+
+Show deployment status.
+
+Usage: serverpod cloud status deployment <subcommand> [arguments]
+
+Options:
+-h, --help    Print this usage information.
+116:  if (pod.runMode == ServerpodRunMode.development) {
+119:      await seedDemoFeed(session);

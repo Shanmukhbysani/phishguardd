@@ -113,6 +113,7 @@ void run(List<String> args) async {
   await pod.start();
 
   // Development only: put 3 synthetic cases in the community feed.
+  // (The cloud uses seedDemoData() below, switched on by a password.)
   if (pod.runMode == ServerpodRunMode.development) {
     final session = await pod.createSession(enableLogging: false);
     try {
