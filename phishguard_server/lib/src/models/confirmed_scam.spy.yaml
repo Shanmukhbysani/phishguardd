@@ -1,0 +1,15 @@
+### Reviewer-confirmed scam indicator. UPI/phone values are salted SHA-256 hashes.
+class: ConfirmedScam
+table: confirmed_scam
+fields:
+  indicatorType: String
+  indicatorValue: String
+  scamType: String?
+  verifiedBy: String
+  verifiedAt: DateTime
+  seenCount: int
+  lastSeenAt: DateTime?
+indexes:
+  confirmed_scam_indicator_idx:
+    fields: indicatorType, indicatorValue
+    unique: true

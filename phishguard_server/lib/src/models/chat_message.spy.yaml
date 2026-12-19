@@ -1,0 +1,14 @@
+### One message in a chat (case).
+class: ChatMessage
+table: chat_message
+fields:
+  caseId: int
+  userId: int
+  role: String
+  kind: String
+  text: String
+  status: String
+  createdAt: DateTime
+indexes:
+  chat_message_case_created_idx:
+    fields: caseId, createdAt

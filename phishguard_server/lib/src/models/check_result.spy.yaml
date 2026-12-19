@@ -1,0 +1,9 @@
+### One check in the score breakdown. status: ok, skipped, not_applicable.
+class: CheckResult
+fields:
+  check: String
+  label: String
+  status: String
+  points: int
+  max: int
+  detail: String?

@@ -1,0 +1,5 @@
+### A report action button (label + tel:/https link).
+class: ActionLink
+fields:
+  label: String
+  url: String

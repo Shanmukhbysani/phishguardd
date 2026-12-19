@@ -1,0 +1,34 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+account:
+  - createAnonymous:
+  - myPairingCode:
+  - pairExtension:
+  - deleteMyData:
+cases:
+  - list:
+  - get:
+  - watch:
+chat:
+  - messages:
+  - ask:
+feed:
+  - trending:
+scan:
+  - submitText:
+  - submitImage:
+greeting:
+  - hello:

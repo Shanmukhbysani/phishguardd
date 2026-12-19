@@ -1,0 +1,5 @@
+### Pushed on the cases.watch stream: the case and all its chat messages.
+class: CaseUpdate
+fields:
+  scamCase: ScamCase
+  messages: List<ChatMessage>

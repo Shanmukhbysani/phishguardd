@@ -1,0 +1,14 @@
+### Extra token (e.g. Chrome extension) linked to an existing AppUser. Hash only.
+class: DeviceToken
+table: device_token
+fields:
+  userId: int
+  tokenHash: String
+  kind: String
+  createdAt: DateTime
+indexes:
+  device_token_hash_idx:
+    fields: tokenHash
+    unique: true
+  device_token_user_idx:
+    fields: userId

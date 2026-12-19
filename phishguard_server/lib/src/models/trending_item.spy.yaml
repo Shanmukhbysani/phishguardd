@@ -1,0 +1,7 @@
+### A published, reviewer-approved example for the community feed. No personal data.
+class: TrendingItem
+fields:
+  scamType: String?
+  snippet: String
+  reasons: List<String>
+  createdAt: DateTime

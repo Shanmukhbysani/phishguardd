@@ -1,0 +1,36 @@
+### One case = one chat. Raw text is never stored, only n8n's masked text.
+class: ScamCase
+table: scam_case
+fields:
+  userId: int
+  source: String
+  inputType: String
+  status: String
+  maskedText: String?
+  urls: List<String>
+  domains: List<String>
+  upiIds: List<String>
+  score: int?
+  verdict: String?
+  scamType: String?
+  language: String?
+  reasons: List<String>
+  userReason: String?
+  nextSteps: List<String>
+  whatHappensNext: String?
+  actions: List<ActionLink>
+  urgentSteps: List<String>
+  breakdown: List<CheckResult>
+  checksCompleted: String?
+  disagreement: bool
+  matchedConfirmed: bool
+  verifiedBy: String?
+  reviewerDecision: String?
+  published: bool
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  scam_case_user_created_idx:
+    fields: userId, createdAt
+  scam_case_published_idx:
+    fields: published

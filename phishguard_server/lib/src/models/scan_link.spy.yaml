@@ -1,0 +1,5 @@
+### A link found in a scanned message or page.
+class: ScanLink
+fields:
+  text: String
+  href: String

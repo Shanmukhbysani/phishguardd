@@ -1,0 +1,14 @@
+### Anonymous device account. Only the hash of the device token is stored.
+class: AppUser
+table: app_user
+fields:
+  tokenHash: String
+  pairingCode: String
+  createdAt: DateTime
+indexes:
+  app_user_pairing_code_idx:
+    fields: pairingCode
+    unique: true
+  app_user_token_hash_idx:
+    fields: tokenHash
+    unique: true

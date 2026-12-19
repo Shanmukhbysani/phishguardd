@@ -1,0 +1,5 @@
+### Public community feed for the last 7 days.
+class: TrendingFeed
+fields:
+  counts: List<ScamTypeCount>
+  items: List<TrendingItem>

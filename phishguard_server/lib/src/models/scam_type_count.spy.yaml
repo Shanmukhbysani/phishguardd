@@ -1,0 +1,5 @@
+### Number of published cases for one scam type.
+class: ScamTypeCount
+fields:
+  scamType: String
+  count: int

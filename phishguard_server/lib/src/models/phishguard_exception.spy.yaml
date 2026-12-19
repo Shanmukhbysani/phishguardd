@@ -1,0 +1,5 @@
+### Clear, safe error returned to clients (never contains tokens or secrets).
+exception: PhishGuardException
+fields:
+  message: String
+  code: String
